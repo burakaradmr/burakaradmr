@@ -1,20 +1,11 @@
-<h1 align="left">Hi, I'm Burak Karademir 👋🏾 👨‍💻</h1>
+# Burak Karademir
 
-### 👨‍💻 About Me
+Antalya'da yazılım geliştiriyorum. Web uygulamaları, yapay zekâ destekli araçlar ve Garry's Mod eklentileri yapıyorum.
 
-- 🧠 **Reverse Engineering & Memory Manipulation** — Hunting offsets and pointers to develop sophisticated game internals using **C++** and **Python**
-- 🕹️ Architecting advanced gameplay systems and frameworks within the **Garry's Mod** ecosystem (**Helix** & **Lilia**)
-- ⚛️ Engineering modern, type-safe web interfaces using **React** and **TypeScript**
-- 🛠️ Building high-performance automation tools and low-level utilities with **Python** and **Rust**
-- 🚀 Focused on **System Optimization**, **Server Architecture**, and **Internal Tooling**
-- 📫 Reach me at **karademirburak04@gmail.com**
+- [Cinedent](https://cinedent.burakkarademir.dev): diş klinikleri için vaka takibi ve 3D tedavi planlama
+- [Hogwarts RP](https://github.com/burakaradmr/hogwarts-rp): Garry's Mod Hogwarts roleplay eklentisi
+- [Araç Kiralama Portalı](https://github.com/burakaradmr/Arac-Kiralama-Portali): ASP.NET Core MVC ve SQL Server
 
----
+C#, ASP.NET Core, Python, TypeScript, Lua
 
-### 🌐 Connect With Me
-
-<p align="left">
-  <a href="https://x.com/burakaradmr" target="_blank"><img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/x-social-media-logo-icon.png" alt="Twitter" height="40" width="40"></a>
-  <a href="https://www.instagram.com/burakaradmr/" target="_blank"><img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/ig-instagram-icon.png" alt="Instagram" height="40" width="40"></a>
-  <a href="https://www.youtube.com/@burki2m" target="_blank"><img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/youtube-color-icon.png" alt="YouTube" height="40" width="40"></a>
-</p>
+[burakkarademir.dev](https://burakkarademir.dev) · [X](https://x.com/burakaradmr) · [Instagram](https://www.instagram.com/burakaradmr/) · [YouTube](https://www.youtube.com/@burki2m)
