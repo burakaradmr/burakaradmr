@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="https://burakkarademir.dev"><img src="balina.gif" alt="Harflerden çizilmiş, yüzen bir katil balina" width="100%"></a>
+</p>
+<p align="right"><sub>animasyon: <a href="https://github.com/sherl98/dsh-orca-ocean">sherl98/dsh-orca-ocean</a> (MIT)</sub></p>
+
 # Burak Karademir
 
 Antalya'da yazılım geliştiriyorum. Web uygulamaları, yapay zekâ destekli araçlar ve Garry's Mod eklentileri yapıyorum.
