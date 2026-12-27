@@ -1,7 +1,7 @@
 <p align="center">
-  <a href="https://burakkarademir.dev"><img src="balina.gif" alt="Harflerden çizilmiş, yüzen bir katil balina" width="100%"></a>
+  <a href="https://burakkarademir.dev"><img src="balina.gif" alt="Sudan sıçrayan balina, noktalar ve kod satırlarıyla çizilmiş" width="100%"></a>
 </p>
-<p align="right"><sub>animasyon: <a href="https://github.com/sherl98/dsh-orca-ocean">sherl98/dsh-orca-ocean</a> (MIT)</sub></p>
+<p align="right"><sub>animasyon: <a href="https://github.com/deepseek-ai/deepseek-harness">DeepSeek Harness</a> (MIT)</sub></p>
 
 # Burak Karademir
 
